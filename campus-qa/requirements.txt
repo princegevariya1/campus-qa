@@ -1,0 +1,7 @@
+ollama
+pymupdf
+numpy
+rank-bm25
+streamlit
+psutil
+openpyxl
